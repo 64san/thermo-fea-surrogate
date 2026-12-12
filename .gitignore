@@ -6,3 +6,5 @@ __pycache__/
 *.cvg
 *.sta
 *.msh
+
+benchmarks/run_*/
