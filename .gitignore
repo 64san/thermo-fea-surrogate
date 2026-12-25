@@ -8,3 +8,5 @@ __pycache__/
 *.msh
 
 benchmarks/run_*/
+
+runs/
